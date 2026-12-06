@@ -1,0 +1,27 @@
+@relation employes_taux_clustered
+
+@attribute Instance_number numeric
+@attribute nom {Alaoui,Amrani,Benali,Berrada,Cherkaoui,Chraibi,Dubois,'El Idrissi',Fassi,Haddad,Lahlou,Mansouri,Ruiz,Tazi,Zahra}
+@attribute prenom {Hind,Youssef,Ahmed,Omar,Lina,Salma,Claire,Sara,Mehdi,Karim,Nadia,Reda,Carlos,Imane,Fatima}
+@attribute service {Production,Informatique,Finance,Commercial,RH}
+@attribute jours_absence numeric
+@attribute nb_demandes numeric
+@attribute taux_absenteisme numeric
+@attribute Cluster {cluster0,cluster1,cluster2}
+
+@data
+0,Alaoui,Hind,Production,78,5,17.73,cluster0
+1,Amrani,Youssef,Informatique,25,6,5.68,cluster2
+2,Benali,Ahmed,Informatique,8,3,1.82,cluster1
+3,Berrada,Omar,Production,34,6,7.73,cluster2
+4,Cherkaoui,Lina,Finance,73,5,16.59,cluster0
+5,Chraibi,Salma,Production,69,6,15.68,cluster0
+6,Dubois,Claire,Commercial,6,4,1.36,cluster1
+7,'El Idrissi',Sara,RH,7,3,1.59,cluster1
+8,Fassi,Mehdi,Commercial,76,7,17.27,cluster0
+9,Haddad,Karim,Commercial,35,6,7.95,cluster2
+10,Lahlou,Nadia,RH,33,8,7.5,cluster2
+11,Mansouri,Reda,Informatique,68,6,15.45,cluster0
+12,Ruiz,Carlos,Finance,7,2,1.59,cluster1
+13,Tazi,Imane,Finance,26,5,5.91,cluster2
+14,Zahra,Fatima,Production,9,3,2.05,cluster1
